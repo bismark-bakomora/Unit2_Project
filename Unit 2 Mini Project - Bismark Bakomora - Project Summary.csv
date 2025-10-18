@@ -1,0 +1,14 @@
+Project Information,
+Name,Bismark Bakomora
+Domain,Finance
+,
+Data Cleaning Summary,
+"During the data cleaning process, all three datasets (Accounts, Customers, and Transactions) were reviewed for accuracy and consistency. Duplicates, missing values, and formatting errors were checked across all sheets. No major issues were found, but inconsistent date formats in the Accounts and Transactions sheets were corrected by converting the columns to a uniform date type. Overall, the data was clean, structured, and ready for linking and analysis.",
+,
+Key Insights from Analysis,
+Insights,Details
+Most Used Payment Method,"Card payments recorded the highest spending of GHS 5,166, showing a preference for digital payments."
+Cash and Mobile Money Usage,"Cash transactions totaled GHS 2,923, while Mobile Money followed closely with GHS 2,526, indicating balanced usage."
+Top Spending Categories,"The highest spending categories were Healthcare (GHS 2,150), Other (GHS 2,220), and Utilities (GHS 2,078)."
+Highest Spending Customers,"Afia Darko (GHS 2,961) was the top spender, followed by Yaw Asare (GHS 2,193) and Yaw Boateng (GHS 1,354)."
+Overall Spending,"The total expenditure across all customers and categories was GHS 10,615, reflecting diverse spending patterns."
